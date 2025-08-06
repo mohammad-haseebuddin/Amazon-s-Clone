@@ -188,7 +188,7 @@ body {
 .panel-sale {
     height: 39px;
     width: 20%;
-    /* background-image: url(whatsapp\ pics/sale.jpg); */
+    /* background-image: url("sale.jpg"); */
     /* background-size: cover; */
     /* background-repeat: no-repeat; */
 }
@@ -202,7 +202,7 @@ body {
     height: 400px;
     width: 98.5%;
     margin: auto;
-    background-image: url("whatsapp\ pics/hero.jpg");
+    background-image: url("hero.jpg");
     background-size: cover;
     background-repeat: no-repeat;
     mask-image: linear-gradient(to bottom, white 50%, transparent 100%);
@@ -419,4 +419,5 @@ body {
     gap: 30px;
     align-items: center;
 }
+
 
